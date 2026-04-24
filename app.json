@@ -3,7 +3,7 @@
     "name": "rna-ex2",
     "slug": "rna-ex2",
     "version": "1.0.0",
-    "orientation": "portrait",
+    "orientation": "default",
     "icon": "./assets/images/icon.png",
     "scheme": "rnaex2",
     "userInterfaceStyle": "automatic",
